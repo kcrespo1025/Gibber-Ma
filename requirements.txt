@@ -1,0 +1,6 @@
+# Torch is provided by the environment (a ROCm build is recommended on AMD).
+numpy>=1.24
+pyarrow>=14
+tokenizers>=0.15
+# Optional, only for check_assets.py font verification:
+# fonttools>=4.40

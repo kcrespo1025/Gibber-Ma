@@ -1,0 +1,69 @@
+{
+  "format": "gibber-shards-v1",
+  "created_utc": "2026-12-13T05:32:35+00:00",
+  "codec_version": "alien-alphabet-v1",
+  "codec_hash": "4ef59f168e53158742c93ad24186a6525fd3c16af387f39e9bc921c8af91ffa2",
+  "tokenizer_file": "tokenizer.json",
+  "tokenizer_sha256": "e7badb09e68d550d641e78a67fa15cf775c244d78310d562521033472f19a8cb",
+  "vocab_size": 4096,
+  "eos_id": 2,
+  "bos_id": 1,
+  "dtype": "uint16",
+  "seed": 1337,
+  "sources": {
+    "tinystories": {
+      "documents": 500
+    },
+    "simplestories": {
+      "documents": 500
+    },
+    "wikitext103": {
+      "documents": 500
+    }
+  },
+  "val_sources": {
+    "wikitext103_val": {
+      "documents": 103
+    },
+    "tinystories_val": {
+      "documents": 96
+    },
+    "simplestories_val": {
+      "documents": 108
+    }
+  },
+  "train": {
+    "tokens": 284684,
+    "shards": [
+      {
+        "file": "train-00000.bin",
+        "tokens": 100014,
+        "max_id": 4095,
+        "sha256": "f333b7f957e2f589ca933bbcd4b7dc2aeefc1ebf74b6659e652730177ae2742b"
+      },
+      {
+        "file": "train-00001.bin",
+        "tokens": 100031,
+        "max_id": 4095,
+        "sha256": "f49a317c469e30fbfad6af3c9eed0b0c1c7087ac7f196dac7654e4b4089e1200"
+      },
+      {
+        "file": "train-00002.bin",
+        "tokens": 84639,
+        "max_id": 4095,
+        "sha256": "f168cc353e65bbbdef87008f9087e3c68386a70b06886057769538b0366155b4"
+      }
+    ]
+  },
+  "val": {
+    "tokens": 60000,
+    "shards": [
+      {
+        "file": "val-00000.bin",
+        "tokens": 60000,
+        "max_id": 4095,
+        "sha256": "0a1701a67a5f74ba022a9cddbf37f74ca872ece8d359a35fe9872ae00dc27a79"
+      }
+    ]
+  }
+}

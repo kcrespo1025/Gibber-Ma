@@ -1,0 +1,10 @@
+runs/
+data/
+artifacts/
+__pycache__/
+*.pyc
+*.pt
+*.tmp
+*.bin
+samples.txt
+log.csv

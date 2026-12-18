@@ -1,0 +1,85 @@
+@font-face {
+  font-family: "AlienAlphabet";
+  src: url("AlienAlphabet.woff2") format("woff2"),
+       url("AlienAlphabet.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --bg: #0b0f14;
+  --panel: #111823;
+  --line: #223044;
+  --text: #d7e2f0;
+  --dim: #7e8fa6;
+  --glow: #6ee7ff;
+  --alien: #a6ffcb;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 240px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  padding: 18px 16px 20px;
+}
+
+.container { display: flex; flex-direction: column; gap: 12px; }
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.glyph-sample {
+  font-family: "AlienAlphabet", monospace;
+  font-size: 28px;
+  color: var(--alien);
+  text-shadow: 0 0 12px rgba(166, 255, 203, 0.4);
+  line-height: 1;
+}
+
+.title-text {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  color: var(--dim);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #2c4860;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn.off {
+  background: linear-gradient(180deg, #163044, #10202d);
+  color: var(--glow);
+}
+
+.btn.on {
+  background: linear-gradient(180deg, #0d2e1a, #091a0f);
+  color: var(--alien);
+  border-color: #1a4a2a;
+}
+
+.btn:hover { opacity: 0.85; }
+
+.hint {
+  color: var(--dim);
+  font-size: 11px;
+  line-height: 1.5;
+  min-height: 32px;
+}
